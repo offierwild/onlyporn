@@ -1,0 +1,12 @@
+# .loopback.yml — everything is optional, defaults are auto-detected
+agent:
+  mode: managed
+  name: builtin
+  auth: api-key
+autonomy: approve
+test: auto
+release:
+  tag: semver
+  merge: squash
+  changelog: true
+share: snippets
